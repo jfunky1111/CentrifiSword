@@ -28,3 +28,12 @@ This is where I would normally put the BOM, but as this project is literally jus
 
 
 
+Wiring
+
+
+
+<img width="449" height="814" alt="image" src="https://github.com/user-attachments/assets/3e0df246-fc2a-43b2-a10b-9e948d3b9622" />
+
+
+
+
